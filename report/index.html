@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#2f6b50">
+<title>GHA SMART REPORT · แจ้งปัญหาแหล่งท่องเที่ยว</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #f3f8f2; overflow: hidden; }
+  iframe { position: fixed; inset: 0; width: 100%; height: 100%; border: 0; display: block; }
+</style>
+</head>
+<body>
+<iframe id="app" title="GHA SMART REPORT" allow="geolocation; camera; clipboard-write; fullscreen"></iframe>
+<script>
+  /* วางลิงก์ /exec ของ "โปรเจกต์ประชาชน" ระหว่างเครื่องหมาย ' ' บรรทัดล่างนี้ (แก้บรรทัดเดียว) */
+  var EXEC = 'https://script.google.com/macros/s/AKfycbziOX2UvZQ11CAe5ry5Aeh5itM7ZYWxWkaiX0SA0eADY5_RhTHBFXhvTVQvOzGFem5G/exec';
+  document.getElementById('app').src = EXEC + location.search;
+</script>
+</body>
+</html>
