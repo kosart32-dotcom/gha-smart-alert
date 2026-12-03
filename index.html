@@ -11,9 +11,12 @@
 </style>
 </head>
 <body>
-<!-- วางลิงก์เว็บแอปที่ลงท้ายด้วย /exec ระหว่างเครื่องหมายคำพูดด้านล่าง -->
-<iframe id="app" title="GHA SMART ALERT"
-  src="https://script.google.com/macros/s/AKfycbyaIi66BsOl3zdSqTB8zwEFejFE5XoFyUCTKGSJhWtSeuCBkA27VisqryZGx3hSLuJe9g/exec"
-  allow="geolocation; clipboard-write; fullscreen"></iframe>
+<!-- ลิงก์เว็บแอป /exec ของระบบเจ้าหน้าที่ (ถ้าเปลี่ยน แก้บรรทัด EXEC บรรทัดเดียว) -->
+<iframe id="app" title="GHA SMART ALERT" allow="geolocation; clipboard-write; fullscreen"></iframe>
+<script>
+  var EXEC = 'https://script.google.com/macros/s/AKfycbyaIi66BsOl3zdSqTB8zwEFejFE5XoFyUCTKGSJhWtSeuCBkA27VisqryZGx3hSLuJe9g/exec';
+  /* ส่งพารามิเตอร์ต่อเข้าไปในระบบ เช่น ?reportId= จากปุ่มใน LINE */
+  document.getElementById('app').src = EXEC + location.search;
+</script>
 </body>
 </html>
